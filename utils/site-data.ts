@@ -41,9 +41,19 @@ export type PublicationItem = {
 
 export const experience: ExperienceItem[] = [
   {
+    role: "AI Researcher",
+    company: "Autonomy AI",
+    date: "Sep 2026 to Present",
+    link: null,
+    bullets: [
+      "Building autonomous agents that take product ideas through implementation to production PRs.",
+      "Focus on context management, reliability, scalability and evals, making agents dependable on real codebases and across complex workflows.",
+    ],
+  },
+  {
     role: "AI Research Engineer",
     company: "Leoforce",
-    date: "Oct 2025 to Present",
+    date: "Oct 2025 to Sep 2026",
     link: null,
     bullets: [
       "Shipped hybrid search RAG agentic system end-to-end at billion-record scale.",
@@ -233,9 +243,9 @@ export const giscusConfig = {
 export const profile = {
   name: "Dasari Sandhya Rani",
   handle: "sandy",
-  role: "AI Research Engineer",
+  role: "AI Researcher",
   location: "India",
-  bio: "AI Research Engineer at Leoforce, building agentic hybrid-search RAG systems at billion-record scale. Previously enterprise RAG and LLM systems at ANZ. M.Tech, IIT Bombay.",
+  bio: "AI Researcher at Autonomy AI, building autonomous agents that take product ideas to production PRs. Previously agentic hybrid-search RAG at billion-record scale at Leoforce and enterprise RAG at ANZ. M.Tech, IIT Bombay.",
   email: "sandydasari977@gmail.com",
   resume: "/sandy_ai_leo.pdf",
   github: "https://github.com/sandydasari",

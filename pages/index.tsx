@@ -160,13 +160,15 @@ export default function Home({ posts }: Props) {
               />
               <div>
                 <span className="font-mono text-[11px] tracking-[0.18em] uppercase text-AAmuted">
-                  AI Research Engineer · Leoforce
+                  AI Researcher · Autonomy AI
                 </span>
                 <p className="text-AAmuted text-[16px] sm:text-[17px] leading-relaxed max-w-lg mt-3">
-                  I'm an AI Research Engineer at <span className="text-AAtext font-medium">Leoforce</span>, building
-                  {" "}<span className="text-AAtext font-medium">multi-agent systems</span>, the orchestration
-                  patterns, tool use, and routing that make agents actually work together. I stay close to what's new
-                  in agents and write about what holds up. Before that, two years building RAG systems for
+                  I'm an AI Researcher at <span className="text-AAtext font-medium">Autonomy AI</span>, building
+                  {" "}<span className="text-AAtext font-medium">autonomous agents</span> that take product ideas
+                  through implementation to production PRs, with a focus on context management, reliability and evals.
+                  I stay close to what's new in agents and write about what holds up. Before that, multi-agent
+                  hybrid-search RAG at billion-record scale at <span className="text-AAtext font-medium">Leoforce</span>,
+                  and two years building RAG systems for
                   {" "}<span className="text-AAtext font-medium">60k documents</span> at
                   {" "}<span className="text-AAtext font-medium">ANZ</span>, and a patented DL model in the construction
                   domain at <span className="text-AAtext font-medium">IIT Bombay</span>.
