@@ -75,7 +75,7 @@ export default function MyName(props: { finishedLoading: true }) {
             </svg>
           </button>
         </a>
-        <a href="/sandy_ai_leo.pdf" target="_blank" rel="noreferrer">
+        <a href="/Sandhya_Dasari_CV.pdf" target="_blank" rel="noreferrer">
           <button className="text-AAtext text-sm font-medium tracking-wide px-6 py-3.5 rounded border border-AAborder hover:border-AAsecondary/50 hover:text-AAsecondary transition-all duration-200">
             View Resume
           </button>
