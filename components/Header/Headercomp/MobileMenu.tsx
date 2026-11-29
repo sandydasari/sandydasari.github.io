@@ -55,7 +55,7 @@ const MobileMenu = props => {
             </span>
           </Link>
         ))}
-        <a href="/sandy_ai_leo.pdf" target="_blank" rel="noreferrer">
+        <a href="/Sandhya_Dasari_CV.pdf" target="_blank" rel="noreferrer">
           <button className="mt-4 border border-AAsecondary/50 text-AAsecondary text-xs font-mono tracking-widest uppercase py-3 px-8 rounded hover:bg-AAsecondary/10 transition-all duration-200">
             Resume
           </button>

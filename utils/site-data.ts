@@ -247,7 +247,7 @@ export const profile = {
   location: "India",
   bio: "AI Researcher at Autonomy AI, building autonomous agents that take product ideas to production PRs. Previously agentic hybrid-search RAG at billion-record scale at Leoforce and enterprise RAG at ANZ. M.Tech, IIT Bombay.",
   email: "sandydasari977@gmail.com",
-  resume: "/sandy_ai_leo.pdf",
+  resume: "/Sandhya_Dasari_CV.pdf",
   github: "https://github.com/sandydasari",
   linkedin: "https://www.linkedin.com/in/dasari-sandhya-rani/",
 };

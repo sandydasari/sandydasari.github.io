@@ -44,7 +44,7 @@ export default function DesktopMenu(props: { finishedLoading: boolean }) {
         );
       })}
 
-      <a href="/sandy_ai_leo.pdf" target="_blank" rel="noreferrer">
+      <a href="/Sandhya_Dasari_CV.pdf" target="_blank" rel="noreferrer">
         <motion.button
           initial={{ y: -30, opacity: 0 }}
           animate={{ y: 0, opacity: 1 }}
